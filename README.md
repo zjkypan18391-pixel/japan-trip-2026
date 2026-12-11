@@ -1,5 +1,5 @@
-[index (1).html](https://github.com/user-attachments/files/36244405/index.1.html)
-# japan-trip-2026<!doctype html>
+[index.html](https://github.com/user-attachments/files/36244922/index.html)
+<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
